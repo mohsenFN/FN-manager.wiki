@@ -10,7 +10,9 @@
 2. Use /add command-name command-answer for adding custom commands.
 ![alt-warn](https://github.com/mohsenFN/FN-manager/blob/master/images/screenshots/example2.jpg)].
 .
+
 .
+
 .
 
 
