@@ -3,7 +3,7 @@
 We're glad that you choose our bot.
 ### here is instructions:
 * Creating bot.[instructions]()
-* Cloning/Downloading bot.
+* Cloning/Downloading bot.[instructions]()
 * Configuration and Customizing program.[instructions]()
 * Runing bot.[instructions]()
 * Managing group.[instructions]()
